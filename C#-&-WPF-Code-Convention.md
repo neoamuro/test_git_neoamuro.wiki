@@ -20,7 +20,7 @@ Type: class, Struct, enum, interface
 public, method, event, delegate, property
 
 예시)
-```csharp
+```cs
 public class ClientActivity // class
 {
 }
@@ -56,7 +56,7 @@ public class Convention
     public delegate void Send(Message message); // delegate
 }
 ```
-<br>
+<br>  
 \- Camel case  
 : 첫 문자를 소문자로 시작한다. 복합어일 경우 단어 단위로 첫 글자를 대문자, 나머지를 소문자로 표시한다.  
 
@@ -64,7 +64,7 @@ public class Convention
 member field, local variable, parameter
 
 예)  
-```csharp
+```cs
 class Behavior
 {
     private float tagWidth; // member field
@@ -90,7 +90,7 @@ ScrollableX 보다 CanScrollHorizontally  사용.
   \- 2 글자를 초과하는 단어는 변수의 성격에 따라 Pascal / Camel case 를 사용한다.  
 
 예)
-```csharp
+```cs
 // avoid
 protected string Msg { get; set; }
 public Button clkbtn;
@@ -116,7 +116,7 @@ var orm = ORMapping.Create();
 이 때 각 타입 인자의 선언은 해당 인자의 성격을 나타내도록 한다.  
 예시)
 
-```csharp
+```cs
 // avoid
 public class CollectionEx<itm> : List<itm>
 {
@@ -143,7 +143,7 @@ public class PropertySet<TKey, TValue>
 
 예)
 
-```csharp
+```cs
 public class BooleanConverter
 {
 }
@@ -155,7 +155,7 @@ public class PropertyMediator
 
 **- method 는 동사형을 사용한다.**
 
-```csharp
+```cs
 // avoid
 private string Address(string address)
 {
@@ -171,7 +171,7 @@ private string AddAddress(string address)
 
 예)
 
-```csharp
+```cs
 // avoid
 private DataTable _ToResult;
 public DateTime StartToDate { get; set; }
@@ -192,7 +192,7 @@ public DateTime StartedDate { get; set; }
 
 예) 
 
-```csharp
+```cs
 public class CommandManager
 {
     public event EventHandler<RedoEventArgs> OnRedo;
@@ -227,7 +227,7 @@ public class Viewer
 **- 제거할 필요가 없는 Event handler 는 초기화 지점에서 람다로 선언**  
 예)
 
-```csharp
+```cs
 public MainWindow()
 {
     // You can use a lambda expression to define an event handler.
@@ -246,7 +246,7 @@ Prefix Interface
 \- Interface 이름은 "I + interface 이름" 으로 선언.  
 
 예) 
-```csharp
+```cs
 public interface IServiceStatus
 {
 }
@@ -261,7 +261,7 @@ public interface IModelNameFactory
 \- Event 의 이름은 "On + Event 이름 (혹은 과거형)" 으로 선언한다.  
 
 예)  
-```csharp
+```cs
 public event EventHandler OnSizeUpdated; 
  
 public event EventHandler<DataNotifyEventArg> OnDataNotified; 
@@ -275,7 +275,7 @@ public event MouseOverHandler OnMouseOver;
 
 **- 지역변수 언더바**  
   
-```csharp
+```cs
 public class MessageQueue
 {
    private TimeSpan _infiniteTimeout;
@@ -284,7 +284,7 @@ public class MessageQueue
 
 **- 지역변수 private**  
  
-```csharp
+```cs
 public class MessageQueue
 {
    private const int _defaultSize = 10;
@@ -293,7 +293,7 @@ public class MessageQueue
 
 **- Dependency Property의 private field 하단 배치**  
  
-```csharp
+```cs
 public bool MultiVisible
 {
     get { return _multiVisible; }
@@ -304,7 +304,7 @@ private bool _multiVisible = false;
 
 **- nameof 사용**
 
-```csharp
+```cs
 public bool SingleVisible
 {
     get { return _singleVisible; }
@@ -360,7 +360,7 @@ private bool _singleVisible = false;
 
 **- ViewModel**  
 \- 특정 View에서 사용하는 ViewModel의 경우 View name + ViewModel  
-```csharp
+```cs
 public class AboutControlViewModel : BaseViewModel
 {
 }
@@ -372,7 +372,7 @@ public class MapClientControlViewModel : INotifyPropertyChanged
 
 **- 복수형 접미 (e)s**  
 \- collection 형식의 변수와 Field 이름은 복수형 접미를 사용한다.  
-```csharp
+```cs
 public class PropertyCache
 {
     private List<PropertyInfo> _propertyInfos = new List<PropertyInfo>();
@@ -384,7 +384,7 @@ public class PropertyCache
 \- Enum 이름은 복수형 접미를 사용한다.  
 \- Enum의 열거형은 의미상으로 복수가 아니면 복수형을 사용하지 않는다.  
 
-```csharp
+```cs
 public enum Fingers
 {
     Thumb,
@@ -513,7 +513,7 @@ public enum Fingers
 \- 필드 주석 필수 ?  
 \- 주석의 수준  
 
-```csharp
+```cs
 /// <summary>
 /// Confusion Matrix 구조가 변경되서 마이그레이션이 필요함
 /// </summary>
@@ -569,7 +569,7 @@ public void MigrateConfusionMatrix(TrainModel trainInfo)
 : 짧은 문이라도 중괄호를 감싸 표시한다.  
 : 식이 줄바꿈 되면 중괄호를 감싸 표시한다.  
 
-```csharp
+```cs
 // avoid
 if (isEnable) return;
  
@@ -605,7 +605,7 @@ else
 ```
 
 **- for 및 foreach 루프의 루프 변수 형식을 결정하려면 암시적 형식을 사용한다.**
-```csharp
+```cs
 var syllable = "ha";
 var laugh = "";
 for (var i = 0; i < 10; i++) // int i = 0; 대신 var i = 0; 사용.
@@ -630,7 +630,7 @@ foreach (var ch in laugh) // char ch 대신 var ch 사용.
 
 ** - false 표현은 !를 사용하지 않고 == false 를 사용한다. **  
 : true 표현은 == true로 사용하지 않고 그냥 원래 변수나 형식을 사용한다.
-```csharp
+```cs
 var isEnable = false;
 if (isEnable == false) // !isEnable 대신 isEnable == false 사용
 {
@@ -650,7 +650,7 @@ if (selected) // true 값은 그냥 변수 그대로 혹은 형식 그대로를 
 **- Linq foreach **  
 \- foreach를 Linq로 사용한다.  
 
-```csharp
+```cs
 ImageList.ForEachWithIndex((i, item) =>
 {
     item.Idx = i;
@@ -659,7 +659,7 @@ ImageList.ForEachWithIndex((i, item) =>
 
 **- Command 와 Command Delegate naming **
 
-```csharp
+```cs
 
 // Command
 public RelayCommand<object> ApplyCommand { get; private set; }
