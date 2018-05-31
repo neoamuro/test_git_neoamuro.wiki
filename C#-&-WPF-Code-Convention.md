@@ -56,7 +56,7 @@ public class Convention
     public delegate void Send(Message message); // delegate
 }
 ```
-<br><br><br>
+<br>
 \- Camel case  
 : 첫 문자를 소문자로 시작한다. 복합어일 경우 단어 단위로 첫 글자를 대문자, 나머지를 소문자로 표시한다.  
 
@@ -76,10 +76,9 @@ class Behavior
 }
 ```
 
-## 3. General Naming Conventions
-
+## 3. General Naming Conventions  
 \- 이해하기 쉬운 단어 사용  
-AlignmentHorizontal 보다 HorizontalAlignment 사용.
+AlignmentHorizontal 보다 HorizontalAlignment 사용.  
 
 \- 일반적으로 흔히 사용하는 단어 사용  
 ScrollableX 보다 CanScrollHorizontally  사용.
@@ -87,10 +86,10 @@ ScrollableX 보다 CanScrollHorizontally  사용.
 \- 약자, 약어, 이니셜 사용 금지  
 : 약자, 약어는 사용하지 않는다.  
 : 반드시 필요하거나 널리 알려진 단어의 경우에 한하여 일부 사용할 수 있다.  
-  - 축약형 사용 시 2글자 일 경우 모두 대문자를 사용한다.  
-  - 2 글자를 초과하는 단어는 변수의 성격에 따라 Pascal / Camel case 를 사용한다.  
+  \- 축약형 사용 시 2글자 일 경우 모두 대문자를 사용한다.  
+  \- 2 글자를 초과하는 단어는 변수의 성격에 따라 Pascal / Camel case 를 사용한다.  
 
-예시)
+예)
 ``` c#
 // avoid
 protected string Msg { get; set; }
@@ -111,6 +110,7 @@ public class IO
 var orm = ORMapping.Create();
 ```
 
+<br/><br/>
 **\- Generic 의 타입인자는 T 와 같이 한 문자로 사용**  
 : 복수 인자, 혹은 클래스의 타인 인자 외 별도의 타입 인자가 필요할 경우는 여러 개를 사용한다.  
 이 때 각 타입 인자의 선언은 해당 인자의 성격을 나타내도록 한다.  
@@ -186,9 +186,9 @@ public DateTime StartedDate { get; set; }
 : Event 형식은 별도의 delegate를 사용하지 않고 EventHandler 혹은 EventHandler<T> 를 사용한다.  
 : 별도의 EventArgs가 필요할 경우 custom EventArgs 를 만들어 EventHandler<T> 로 사용한다.  
 : Event handler의 시그니처는 EventHandler 선언을 따른다.  
-  - public delegate void EventHandler(object sender, EventArgs e); 기준으로 한다.  
+  \- public delegate void EventHandler(object sender, EventArgs e); 기준으로 한다.  
 : 시그니처는 (object sender, EventArgs e) 로 고정한다.  
-  - EventArgs e 는 EventArgs 를 상속받아 만든 모든 custom EventArgs 를 포함한다.  
+  \- EventArgs e 는 EventArgs 를 상속받아 만든 모든 custom EventArgs 를 포함한다.  
 
 예) 
 
@@ -224,7 +224,7 @@ public class Viewer
 }
 ```
 
-** - 제거할 필요가 없는 Event handler 는 초기화 지점에서 람다로 선언**  
+**- 제거할 필요가 없는 Event handler 는 초기화 지점에서 람다로 선언**  
 예)
 
 ``` c#
