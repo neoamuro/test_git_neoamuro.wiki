@@ -316,7 +316,7 @@ private bool _singleVisible = false;
 
 **- xmlns**  
 \- 선언 시 소문자 첫글자를 관습적으로 사용  
-\- 의미가 불명확하거나 기 선언된 namespace와 중복되면 Camel case 를 따른다.  
+\- 의미가 불명확하거나 기 선언된 namespace와 중복되면 Camel case를 따른다.  
 
 ``` xaml
 <windows:BaseWindow x:Class="Views.Windows.CommonWindow"
