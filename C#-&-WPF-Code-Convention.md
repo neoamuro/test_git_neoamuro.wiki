@@ -239,12 +239,11 @@ public MainWindow()
 ```
 
 ## 4. Prefix / Suffix
-- 접두 및 접미 규칙
-: 지정된 형식이나 필드, 특정 이름의 경우 예외적으로 접두 혹은 접미를 사용하여 표현한다.
-Prefix
-Interface
-- "I" 접두 사용.
-- Interface 이름은 "I + interface 이름" 으로 선언.
+\- 접두 및 접미 규칙  
+: 지정된 형식이나 필드, 특정 이름의 경우 예외적으로 접두 혹은 접미를 사용하여 표현한다.  
+Prefix Interface  
+\- "I" 접두 사용.  
+\- Interface 이름은 "I + interface 이름" 으로 선언.  
 
 예) 
 ``` c#
