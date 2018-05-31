@@ -356,7 +356,7 @@ private bool _singleVisible = false;
 </Grid>
 ```
 
-**- xaml attribute 우선 순위 **  
+**- xaml attribute 우선 순위**  
 \- Width, Height, Visibility, Style, Command 등...
 
 **- ViewModel**  
