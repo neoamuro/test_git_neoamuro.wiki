@@ -658,7 +658,7 @@ ImageList.ForEachWithIndex((i, item) =>
 });
 ```
 
-**- Command 와 Command Delegate naming**
+**- Command, Command Delegate Naming**
 
 ```cs
 
