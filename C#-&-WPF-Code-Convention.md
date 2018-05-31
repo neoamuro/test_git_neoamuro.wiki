@@ -357,7 +357,7 @@ private bool _singleVisible = false;
 ```
 
 **- xaml attribute 우선 순위**  
-\- Width, Height, Visibility, Style, Command 등...
+\- Width, Height, Visibility, Style, Command 등의 위치 순서
 
 **- ViewModel**  
 \- 특정 View에서 사용하는 ViewModel의 경우 View name + ViewModel  
@@ -395,7 +395,7 @@ public enum Fingers
     LittleFinger
 }
 ```
-** xaml 주석 **  
+**xaml 주석**  
 \- 주석을 의무적으로 남길 것인가?  
 \- 어느 수준까지 남길 것인가?  
 
@@ -562,11 +562,11 @@ public void MigrateConfusionMatrix(TrainModel trainInfo)
 }
 ```
 
-**- region 묶음 방식 **  
+**- region 묶음 방식**  
 \- 코드 타입단위  
 \- 로직단위  
 
-** 코드를 1줄로 만들지 않는다.**  
+**코드를 1줄로 만들지 않는다.**  
 : 짧은 문이라도 중괄호를 감싸 표시한다.  
 : 식이 줄바꿈 되면 중괄호를 감싸 표시한다.  
 
@@ -629,7 +629,7 @@ foreach (var ch in laugh) // char ch 대신 var ch 사용.
 }
 ```
 
-** - false 표현은 !를 사용하지 않고 == false 를 사용한다. **  
+**- false 표현은 !를 사용하지 않고 == false 를 사용한다.**  
 : true 표현은 == true로 사용하지 않고 그냥 원래 변수나 형식을 사용한다.
 ```cs
 var isEnable = false;
@@ -648,7 +648,7 @@ if (selected) // true 값은 그냥 변수 그대로 혹은 형식 그대로를 
 }
 ```
 
-**- Linq foreach **  
+**- Linq foreach**  
 \- foreach를 Linq로 사용한다.  
 
 ```cs
@@ -658,7 +658,7 @@ ImageList.ForEachWithIndex((i, item) =>
 });
 ```
 
-**- Command 와 Command Delegate naming **
+**- Command 와 Command Delegate naming**
 
 ```cs
 
